@@ -1,4 +1,4 @@
-ii# Name-IN-GRAPH
+# Name-IN-GRAPH
 This repo is designed to show my name in contribution graph.
 First working on created S it take from 27/09/26 to 17/10/26.
 Need to commit at least 11 times daily.
@@ -218,4 +218,4 @@ Date 08/12/26
 
 Need to commit at least 9 time today.
 
-HHH HHH HHH HHH HHH HHH 
+HHH HHH HHH HHH HHH HHH HHH 
